@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mi Historia - Mi Página</title>
+<link rel="stylesheet" href="CSS/estilos.css">
+</head>
+<body>
+
+<div class="top">
+  <h1>📜 MI VIAJE EN LA HISTORIA</h1>
+  <p>Un personaje, un lugar, un acontecimiento y yo</p>
+</div>
+
+<div class="contenedor">
+
+  <!-- 1. PERSONAJE -->
+  <div class="caja">
+    <span class="etiqueta">👤 PERSONAJE</span>
+    <h2>El Viajero del Tiempo - "Tempo"</h2>
+    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=800" alt="Personaje">
+    <p><b>¿Quién es?</b> Es un personaje inventado que puede viajar a cualquier época. Le encanta aprender historia y contar lo que vio.</p>
+    <p><b>Su frase:</b> "Cada lugar guarda una historia, solo hay que saber escucharla."</p>
+  </div>
+
+  <!-- 2. LUGAR HISTORICO -->
+  <div class="caja">
+    <span class="etiqueta">🏛️ LUGAR HISTÓRICO</span>
+    <h2>Teotihuacán - Estado de México</h2>
+    <img src="https://images.unsplash.com/photo-1518639192441-8fce0a366e2e?w=800" alt="Teotihuacan">
+    <p>La Ciudad de los Dioses. Aquí están la Pirámide del Sol y la Pirámide de la Luna. Fue una de las ciudades más grandes del mundo antiguo.</p>
+    <p><b>Dato curioso:</b> La Pirámide del Sol tiene 65 metros de altura, ¡como un edificio de 20 pisos!</p>
+  </div>
+
+  <!-- 3. ACONTECIMIENTO HISTORICO -->
+  <div class="caja">
+    <span class="etiqueta">📅 ACONTECIMIENTO HISTÓRICO</span>
+    <h2>La Independencia de México - 1810</h2>
+    <img src="https://images.unsplash.com/photo-1518105779142-d975f66f1b0a?w=800" alt="Independencia">
+    <p>El 16 de septiembre de 1810, Miguel Hidalgo dio el Grito de Dolores y empezó la lucha por la independencia de México de España.</p>
+    <p><b>¿Por qué es importante?</b> Gracias a este acontecimiento, México se convirtió en un país libre e independiente.</p>
+  </div>
+
+  <!-- 4. YO -->
+  <div class="caja">
+    <span class="etiqueta">🙋 YO</span>
+    <div class="perfil">
+      <img id="miFoto" src="Img/mi-foto.jpg" onerror="this.src='https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=300'" alt="Yo">
+      <div>
+        <h2 style="margin:0">¡Hola, soy osvaldo</h2>
+        <p style="margin:5px 0">Soy estudiante de Nezahualcóyotl, Estado de México. Me gusta la historia y esta es mi página.</p>
+      </div>
+    </div>
+    <input type="file" id="cambiarMiFoto" accept="image/*" hidden>
+    <button class="btn-yo" onclick="document.getElementById('cambiarMiFoto').click()">📸 Cambiar mi foto</button>
+    <p style="font-size:13px;color:#888;text-align:center">Toca el botón y pon tu foto.</p>
+    <label>Escribe algo sobre ti:</label>
+    <textarea id="sobreMi" placeholder="Me gusta... Mi materia favorita es... Mi sueño es..."></textarea>
+  </div>
+
+  <!-- 5. BOTONES -->
+  <div class="caja" style="text-align:center">
+    <h2>📩 Contáctame</h2>
+    <p>Si te gustó mi página, escríbeme aquí:</p>
+    <a href="https://wa.me/5215500000000?text=Hola!%20Vi%20tu%20página%20de%20historia" target="_blank" style="text-decoration:none">
+      <button class="btn-wa">💬 Escríbeme por WhatsApp</button>
+    </a>
+    <a href="mailto:tu-correo@ejemplo.com?subject=Vi tu página&body=Hola, me gustó tu página" style="text-decoration:none">
+      <button class="btn-mail">📧 Escríbeme por Correo</button>
+    </a>
+    <p style="font-size:12px;color:#888">Cambia el número y el correo por los tuyos.</p>
+  </div>
+
+</div>
+
+<footer>Proyecto escolar - Mi página de historia</footer>
+
+<script src="Js/scripts.js"></script>
+</body>
+</html>
